@@ -5,8 +5,8 @@
 %global _dracut_conf_d /usr/lib/dracut/dracut.conf.d
 %global forgeurl https://github.com/Fred78290/nct6687d
 %global version 1.0
-%global commit 834ff3a184ee29c505976fd783ce4cd01ec85a51
-%global date 20261211
+%global commit de1cd51a66d31cf1030208aa62de6837121fe498
+%global date 20261222
 %global source_date_epoch_from_changelog 0
 %forgemeta
 
